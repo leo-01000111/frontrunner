@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Env
+.env
+
+# Data
+data/raw/
+data/processed/
+*.csv
+*.parquet
+
+# ML
+mlruns/
+checkpoints/
+*.pt
+*.pkl
+
+# Docker
+postgres_data/
+
+# OS
+.DS_Store
+Thumbs.db
